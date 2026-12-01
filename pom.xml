@@ -26,7 +26,7 @@
         <packaging.type>jar</packaging.type>
         <spring-boot.layout>ZIP</spring-boot.layout>
 
-        <govpay-common.version>2.0.4-SNAPSHOT</govpay-common.version>
+        <govpay-common.version>2.0.4</govpay-common.version>
 
         <!-- OWASP Dependency Check -->
         <owasp.falsePositives.dir>src/main/resources/owasp/falsePositives</owasp.falsePositives.dir>
