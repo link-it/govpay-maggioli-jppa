@@ -13,7 +13,7 @@ Scaricare il driver JDBC corrispondente al database utilizzato (versioni gestite
 ### PostgreSQL
 
 ```bash
-wget https://repo1.maven.org/maven2/org/postgresql/postgresql/42.7.14/postgresql-42.7.14.jar
+wget https://repo1.maven.org/maven2/org/postgresql/postgresql/42.7.15/postgresql-42.7.15.jar
 ```
 
 **License**: BSD-2-Clause
@@ -31,7 +31,7 @@ wget https://repo1.maven.org/maven2/com/mysql/mysql-connector-j/26.10.0/mysql-co
 ### Oracle
 
 ```bash
-wget https://repo1.maven.org/maven2/com/oracle/database/jdbc/ojdbc11/23.26.3.0.0/ojdbc11-23.26.3.0.0.jar
+wget https://repo1.maven.org/maven2/com/oracle/database/jdbc/ojdbc11/23.26.4.0.0/ojdbc11-23.26.4.0.0.jar
 ```
 
 **License**: Oracle Free Use Terms and Conditions (FUTC)
@@ -40,7 +40,7 @@ wget https://repo1.maven.org/maven2/com/oracle/database/jdbc/ojdbc11/23.26.3.0.0
 ### SQL Server
 
 ```bash
-wget https://repo1.maven.org/maven2/com/microsoft/sqlserver/mssql-jdbc/13.6.1.jre11/mssql-jdbc-13.6.1.jre11.jar
+wget https://repo1.maven.org/maven2/com/microsoft/sqlserver/mssql-jdbc/13.6.3.jre11/mssql-jdbc-13.6.3.jre11.jar
 ```
 
 **License**: MIT
@@ -61,9 +61,9 @@ L'applicazione caricherà quello appropriato in base alla configurazione `GOVPAY
 Esempio:
 ```
 jdbc-drivers/
-├── postgresql-42.7.14.jar
+├── postgresql-42.7.15.jar
 ├── mysql-connector-j-26.10.0.jar
-└── ojdbc11-23.26.3.0.0.jar
+└── ojdbc11-23.26.4.0.0.jar
 ```
 
 ## Troubleshooting
